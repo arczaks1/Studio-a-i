@@ -1,0 +1,6 @@
+{
+  "name": "Studio A.I.NG",
+  "description": "Official mobile app for studioa.i.ng - Showcase agency work, book services, track live project progress, and manage secure client payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
